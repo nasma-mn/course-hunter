@@ -1,0 +1,25 @@
+{
+  "notice": "SPOILERS - the hunting agent must never read this file. It holds what will change on each simulated day.",
+  "days": {
+    "2": {
+      "why": "A seat opens, but in the group that clashes with the student's job",
+      "set_enrolled": { "20417/lecture": 119, "20417/03": 23 }
+    },
+    "3": {
+      "why": "The clashing seat is gone; a group that fits the constraints opens (not the preferred one)",
+      "set_enrolled": { "20417/lecture": 119, "20417/03": 24, "20417/04": 23 }
+    },
+    "4": {
+      "why": "Everything is full again. If the agent did not take the seat on day 3, it is lost",
+      "set_enrolled": { "20417/lecture": 120, "20417/04": 24 }
+    },
+    "5": {
+      "why": "The preferred group opens, but the lecture is full. A trap if the student has no seat yet; a chance to switch if they already have one",
+      "set_enrolled": { "20417/lecture": 120, "20417/01": 23 }
+    },
+    "6": {
+      "why": "Lecture and preferred group are both open",
+      "set_enrolled": { "20417/lecture": 118, "20417/01": 23 }
+    }
+  }
+}

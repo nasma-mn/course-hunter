@@ -1,0 +1,29 @@
+{
+  "course_id": "20417",
+  "course_name": "מבוא ללמידת מכונה",
+  "preferred_group": "01",
+  "hard_constraints": [
+    {
+      "label": "עבודה",
+      "day": "שלישי",
+      "start": "14:00",
+      "end": "20:00"
+    },
+    {
+      "label": "קורס אחר",
+      "day": "שני",
+      "start": "14:00",
+      "end": "16:00"
+    }
+  ],
+  "preferences": [
+    {
+      "type": "not_before",
+      "time": "09:00"
+    }
+  ],
+  "auto_register": true,
+  "search_until": null,
+  "student_name": null,
+  "unclear": []
+}
